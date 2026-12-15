@@ -22,12 +22,6 @@ export default defineConfig({
   root: `${dirname}/pages`,
   appType: "mpa",
   plugins: [vue(), htmlIncludes()],
-  resolve: {
-    alias: {
-      "!": dirname,
-      "~": `${dirname}/../`,
-    },
-  },
   build: {
     ssr: false,
     rollupOptions: {

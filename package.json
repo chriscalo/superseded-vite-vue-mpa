@@ -17,9 +17,6 @@
     "build": "TODO: build ui package",
     "preview": "TODO: node server/index.js?"
   },
-  "dependencies": {
-    "~": "file:./"
-  },
   "devDependencies": {
     "nodemon": "^3.1.14"
   },
